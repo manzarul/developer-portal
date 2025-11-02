@@ -5,6 +5,7 @@ This is your newly scaffolded Backstage App, Good Luck!
 To start the app, run:
 
 ```sh
+install node version 20
 yarn install
 yarn dev
 ```
